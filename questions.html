@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الأسئلة والاختبارات - EduLink</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <div class="logo">
+          <div class="logo-icon">📚</div>
+          <span>EduLink</span>
+        </div>
+        <nav>
+          <a href="index.html">الرئيسية</a>
+          <a href="platform.html">المنصة</a>
+          <a href="questions.html" class="active">الأسئلة</a>
+          <a href="discussion.html">النقاش</a>
+        </nav>
+        <div class="auth-buttons">
+          <a href="login.html" class="btn btn-secondary">دخول</a>
+        </div>
+        <button class="menu-toggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Questions Section -->
+  <section class="bg-light">
+    <div class="container">
+      <div class="quiz-container">
+        <div style="text-align: center; margin-bottom: 3rem;">
+          <h1 style="color: var(--primary-color); margin-bottom: 1rem;">اختبار تقييمي</h1>
+          <p style="color: var(--text-light); font-size: 1.05rem;">أجب على الأسئلة التالية لتقييم مستواك</p>
+        </div>
+
+        <!-- Question 1 -->
+        <div class="question-box">
+          <h2 class="question-title">السؤال 1: ما معنى "AI"؟</h2>
+          
+          <form id="quizForm">
+            <div class="option">
+              <input type="radio" id="option1" name="answer" value="A">
+              <label for="option1" class="option-label">A) الإنترنت الاصطناعي</label>
+            </div>
+
+            <div class="option">
+              <input type="radio" id="option2" name="answer" value="B">
+              <label for="option2" class="option-label">B) التفاعل الآلي</label>
+            </div>
+
+            <div class="option">
+              <input type="radio" id="option3" name="answer" value="C">
+              <label for="option3" class="option-label">C) الذكاء الاصطناعي</label>
+            </div>
+
+            <div class="option">
+              <input type="radio" id="option4" name="answer" value="D">
+              <label for="option4" class="option-label">D) التكامل المتقدم</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block" style="margin-top: 2rem;">إرسال الإجابة</button>
+          </form>
+        </div>
+
+        <!-- Additional Questions Info -->
+        <div class="card" style="margin-top: 2rem; background-color: var(--white); border-left: 4px solid var(--primary-color);">
+          <h3 style="color: var(--primary-color); margin-bottom: 1rem;">معلومات الاختبار</h3>
+          <ul style="list-style-position: inside; color: var(--text-light);">
+            <li>عدد الأسئلة: 10 أسئلة</li>
+            <li>المدة الزمنية: 30 دقيقة</li>
+            <li>درجة النجاح: 60% فما فوق</li>
+            <li>يمكنك إعادة الاختبار مرة واحدة</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Previous Results Section -->
+  <section class="bg-white">
+    <div class="container">
+      <div class="quiz-container">
+        <h2 style="color: var(--primary-color); text-align: center; margin-bottom: 2rem;">نتائجك السابقة</h2>
+        
+        <table>
+          <thead>
+            <tr>
+              <th>رقم الاختبار</th>
+              <th>التاريخ</th>
+              <th>الدرجة</th>
+              <th>الحالة</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>اختبار 1</td>
+              <td>2026-02-05</td>
+              <td>85%</td>
+              <td><span style="color: var(--success); font-weight: 600;">نجح</span></td>
+            </tr>
+            <tr>
+              <td>اختبار 2</td>
+              <td>2026-02-03</td>
+              <td>92%</td>
+              <td><span style="color: var(--success); font-weight: 600;">نجح</span></td>
+            </tr>
+            <tr>
+              <td>اختبار 3</td>
+              <td>2026-02-01</td>
+              <td>78%</td>
+              <td><span style="color: var(--success); font-weight: 600;">نجح</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tips Section -->
+  <section class="bg-light">
+    <div class="container">
+      <div class="section-header">
+        <h2>نصائح للنجاح في الاختبارات</h2>
+        <p>اتبع هذه النصائح لتحسين أدائك في الاختبارات</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div style="font-size: 2.5rem; margin-bottom: 1rem; text-align: center;">📚</div>
+          <h3 style="text-align: center; color: var(--primary-color);">المراجعة المنتظمة</h3>
+          <p style="text-align: center;">قم بمراجعة المواد الدراسية بشكل منتظم وليس قبل الاختبار مباشرة</p>
+        </div>
+        <div class="card">
+          <div style="font-size: 2.5rem; margin-bottom: 1rem; text-align: center;">⏰</div>
+          <h3 style="text-align: center; color: var(--primary-color);">إدارة الوقت</h3>
+          <p style="text-align: center;">وزع وقتك على الأسئلة بشكل متساوٍ ولا تتوقف طويلاً على سؤال واحد</p>
+        </div>
+        <div class="card">
+          <div style="font-size: 2.5rem; margin-bottom: 1rem; text-align: center;">🧠</div>
+          <h3 style="text-align: center; color: var(--primary-color);">التركيز والهدوء</h3>
+          <p style="text-align: center;">ابقَ هادئاً ومركزاً أثناء الاختبار واقرأ الأسئلة بعناية</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>EduLink</h3>
+          <p>منصة تعليمية موحدة توفر حلول متكاملة للطلاب والأساتذة.</p>
+        </div>
+        <div class="footer-section">
+          <h3>روابط سريعة</h3>
+          <a href="index.html">الرئيسية</a>
+          <a href="platform.html">المنصة</a>
+          <a href="questions.html">الأسئلة</a>
+          <a href="discussion.html">النقاش</a>
+        </div>
+        <div class="footer-section">
+          <h3>تواصل معنا</h3>
+          <p>البريد الإلكتروني: info@edulink.edu.sa</p>
+          <p>الهاتف: +966 (12) 345-6789</p>
+          <p>الموقع: المملكة العربية السعودية</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 EduLink. جميع الحقوق محفوظة.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>غرفة النقاش - EduLink</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <div class="logo">
+          <div class="logo-icon">📚</div>
+          <span>EduLink</span>
+        </div>
+        <nav>
+          <a href="index.html">الرئيسية</a>
+          <a href="platform.html">المنصة</a>
+          <a href="questions.html">الأسئلة</a>
+          <a href="discussion.html" class="active">النقاش</a>
+        </nav>
+        <div class="auth-buttons">
+          <a href="login.html" class="btn btn-secondary">دخول</a>
+        </div>
+        <button class="menu-toggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Discussion Section -->
+  <section class="bg-light">
+    <div class="container">
+      <div class="discussion-container">
+        <div style="text-align: center; margin-bottom: 3rem;">
+          <h1 style="color: var(--primary-color); margin-bottom: 1rem;">غرفة النقاش</h1>
+          <p style="color: var(--text-light); font-size: 1.05rem;">شارك أفكارك وآراءك مع الأساتذة والزملاء</p>
+        </div>
+
+        <!-- Comment Form -->
+        <div class="comment-form">
+          <h3 style="color: var(--primary-color); margin-bottom: 1.5rem;">أضف تعليقك</h3>
+          <form id="commentForm">
+            <textarea id="commentText" class="comment-textarea" placeholder="أدخل تعليقك هنا..."></textarea>
+            <button type="submit" class="btn btn-primary btn-block">إرسال التعليق</button>
+          </form>
+        </div>
+
+        <!-- Comments Container -->
+        <div id="commentsContainer">
+          <!-- Sample Comments -->
+          <div class="card" style="margin-bottom: 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+              <strong style="color: var(--primary-color);">د. محمود الماروهي</strong>
+              <span style="color: var(--text-light); font-size: 0.9rem;">منذ ساعة</span>
+            </div>
+            <p>هذه منصة رائعة جداً! أتطلع لرؤية المزيد من الميزات والدورات التعليمية المتقدمة.</p>
+          </div>
+
+          <div class="card" style="margin-bottom: 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+              <strong style="color: var(--primary-color);">أحمد علي</strong>
+              <span style="color: var(--text-light); font-size: 0.9rem;">منذ 2 ساعة</span>
+            </div>
+            <p>شكراً على الشرح الوافي. هل يمكن إضافة المزيد من الأمثلة العملية في الدروس؟</p>
+          </div>
+
+          <div class="card" style="margin-bottom: 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+              <strong style="color: var(--primary-color);">فاطمة محمد</strong>
+              <span style="color: var(--text-light); font-size: 0.9rem;">منذ 3 ساعات</span>
+            </div>
+            <p>لدي سؤال عن المحاضرة الأخيرة. هل يمكن للأستاذ توضيح النقطة الثالثة أكثر؟</p>
+          </div>
+
+          <div class="card" style="margin-bottom: 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+              <strong style="color: var(--primary-color);">محمد حسن</strong>
+              <span style="color: var(--text-light); font-size: 0.9rem;">منذ 5 ساعات</span>
+            </div>
+            <p>تجربة رائعة حتى الآن. الواجهة سهلة الاستخدام والمحتوى مفيد جداً. شكراً للفريق!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Discussion Guidelines Section -->
+  <section class="bg-white">
+    <div class="container">
+      <div class="section-header">
+        <h2>قواعد النقاش</h2>
+        <p>يرجى اتباع هذه القواعس للحفاظ على بيئة نقاش احترافية وودية</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div style="font-size: 2.5rem; margin-bottom: 1rem; text-align: center;">✅</div>
+          <h3 style="text-align: center; color: var(--primary-color);">كن محترماً</h3>
+          <p style="text-align: center;">احترم آراء الآخرين حتى لو اختلفت معهم، وتجنب الكلمات الجارحة</p>
+        </div>
+        <div class="card">
+          <div style="font-size: 2.5rem; margin-bottom: 1rem; text-align: center;">🎯</div>
+          <h3 style="text-align: center; color: var(--primary-color);">ركز على الموضوع</h3>
+          <p style="text-align: center;">ركز تعليقاتك على الموضوع الأساسي للنقاش وتجنب الخروج عن الموضوع</p>
+        </div>
+        <div class="card">
+          <div style="font-size: 2.5rem; margin-bottom: 1rem; text-align: center;">📝</div>
+          <h3 style="text-align: center; color: var(--primary-color);">اكتب بوضوح</h3>
+          <p style="text-align: center;">اكتب تعليقاتك بشكل واضح ومفهوم واستخدم اللغة الفصحى أو الفصحى المبسطة</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Active Discussions Section -->
+  <section class="bg-light">
+    <div class="container">
+      <div class="section-header">
+        <h2>النقاشات النشطة</h2>
+        <p>انضم إلى النقاشات الجارية حول مواضيع مختلفة</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3 style="color: var(--primary-color); margin-bottom: 1rem;">كيفية تحسين مهارات البرمجة</h3>
+          <p style="margin-bottom: 1rem;">نقاش عام حول أفضل الطرق والموارد لتطوير مهارات البرمجة</p>
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="color: var(--text-light); font-size: 0.9rem;">👥 45 مشارك</span>
+            <a href="#" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.9rem;">انضم</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="color: var(--primary-color); margin-bottom: 1rem;">تطبيقات الذكاء الاصطناعي</h3>
+          <p style="margin-bottom: 1rem;">نقاش متقدم حول تطبيقات الذكاء الاصطناعي في الحياة العملية</p>
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="color: var(--text-light); font-size: 0.9rem;">👥 32 مشارك</span>
+            <a href="#" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.9rem;">انضم</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="color: var(--primary-color); margin-bottom: 1rem;">تعلم اللغة الإنجليزية</h3>
+          <p style="margin-bottom: 1rem;">نقاش تفاعلي لمساعدة الطلاب على تحسين مهارات اللغة الإنجليزية</p>
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="color: var(--text-light); font-size: 0.9rem;">👥 58 مشارك</span>
+            <a href="#" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.9rem;">انضم</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>EduLink</h3>
+          <p>منصة تعليمية موحدة توفر حلول متكاملة للطلاب والأساتذة.</p>
+        </div>
+        <div class="footer-section">
+          <h3>روابط سريعة</h3>
+          <a href="index.html">الرئيسية</a>
+          <a href="platform.html">المنصة</a>
+          <a href="questions.html">الأسئلة</a>
+          <a href="discussion.html">النقاش</a>
+        </div>
+        <div class="footer-section">
+          <h3>تواصل معنا</h3>
+          <p>البريد الإلكتروني: info@edulink.edu.sa</p>
+          <p>الهاتف: +966 (12) 345-6789</p>
+          <p>الموقع: المملكة العربية السعودية</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 EduLink. جميع الحقوق محفوظة.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
